@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vintage Arcade - Tienda de Juegos</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #222;
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+        }
+        header h1 {
+            font-size: 3em;
+            text-transform: uppercase;
+            color: #FF6600;
+        }
+        .games-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+        .game {
+            background-color: #444;
+            border-radius: 8px;
+            padding: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s ease;
+        }
+        .game:hover {
+            transform: scale(1.05);
+        }
+        .game img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        .game h2 {
+            text-align: center;
+            font-size: 1.5em;
+            margin: 10px 0;
+        }
+        .game p {
+            text-align: center;
+            font-size: 1.2em;
+            color: #FF6600;
+        }
+        .game a {
+            display: block;
+            text-align: center;
+            margin-top: 15px;
+            padding: 10px;
+            background-color: #FF6600;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        .game a:hover {
+            background-color: #FF3300;
+        }
+        .centrado-footer {
+            text-align: center;
+            background-color: #333;
+            color: #ccc;
+            padding: 20px;
+            font-size: 1em;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Vintage Arcade</h1>
+        <p>¡Bienvenido a la tienda más retro de juegos arcade!</p>
+    </header>
+
+    <div class="games-container">
+        <!-- Juego 1 -->
+        <div class="game">
+            <img src="https://vintagearcade.net/wp-content/uploads/2015/02/10-yard-fight-1-500x649.jpg" alt="Juego 1">
+            <h2>10 YARD FIGHT</h2>
+            <p>$3,195.00</p>
+            <a href="https://vintagearcade.net/shop/arcade-games/10-yard-fight-arcade-game/" target="_blank">Comprar Ahora</a>
+        </div>
+
+        <!-- Juego 2 -->
+        <div class="game">
+            <img src="https://vintagearcade.net/wp-content/uploads/2015/02/jrpacman_flyer-500x382.jpg" alt="Juego 2">
+            <h2>Jr. Pacman</h2>
+            <p>$2,895.00</p>
+            <a href="https://vintagearcade.net/shop/arcade-games/jr-pacman-arcade-game/" target="_blank">Comprar Ahora</a>
+        </div>
+
+        <!-- Juego 3 -->
+        <div class="game">
+            <img src="https://vintagearcade.net/wp-content/uploads/2023/10/A5jV8KPg-500x647.png" alt="Juego 3">
+            <h2>Venom Pro</h2>
+            <p>$6,499.00</p>
+            <a href="https://vintagearcade.net/shop/pinball-games/venom-pro/" target="_blank">Comprar Ahora</a>
+        </div>
+
+        <!-- Juego 4 -->
+        <div class="game">
+            <img src="https://vintagearcade.net/wp-content/uploads/2015/02/IndianaJonesSide2.jpg" alt="Juego 4">
+            <h2>Indiana Jones</h2>
+            <p>$3,895.00</p>
+            <a href="https://vintagearcade.net/shop/arcade-games/indiana-jones-arcade-game/" target="_blank">Comprar Ahora</a>
+        </div>
+
+        <!-- Juego 5 -->
+        <div class="game">
+            <img src="https://vintagearcade.net/wp-content/uploads/2015/02/Mortal-Kombat-3-Arcade-Game.jpg" alt="Juego 5">
+            <h2>Mortal Kombat 3 Ultimate</h2>
+            <p>$3,995.00</p>
+            <a href="https://vintagearcade.net/shop/arcade-games/mortal-kombat-3-ultimate-arcade-game/" target="_blank">Comprar Ahora</a>
+        </div>
+
+        <!-- Juego 6 -->
+        <div class="game">
+            <img src="https://vintagearcade.net/wp-content/uploads/2016/07/iceball.jpg" alt="Juego 6">
+            <h2>Ice Ball Skeeball</h2>
+            <p>$4,295.00</p>
+            <a href="https://vintagearcade.net/shop/cocktail-tables/ice-ball-skeeball/" target="_blank">Comprar Ahora</a>
+            
+        </div>
+    </div>
+
+    <footer class="centrado-footer"> 
+        <p>Desarrollado por <strong>Santino Fuentes</strong> y <strong>Dakota Diaz</strong></p>
+        <p>Institución <strong>María Auxiliadora</strong></p>
+    </footer>
+
+
+</body>
+</html>

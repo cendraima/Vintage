@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suculentas</title>
+    <style>
+        /* Estilos generales */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e8f8e6; /* Verde claro de fondo */
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Encabezado */
+        header {
+            text-align: center;
+            padding: 20px;
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+
+        header h2 {
+            font-size: 1.5em;
+            margin-top: 0;
+        }
+
+        /* Sección de plantas */
+        .plantas {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            margin: 20px 0;
+        }
+
+        .planta {
+            width: 22%;
+            margin-bottom: 20px;
+            text-align: center;
+            background-color: white;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .planta img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        .precio {
+            font-size: 1.2em;
+            color: #e74c3c;
+        }
+
+        h3 {
+            font-size: 1.5em;
+        }
+
+        .cuidados {
+            font-size: 1em;
+            color: #555;
+        }
+
+        /* Formulario de compra */
+        .compra {
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        .compra h3 {
+            font-size: 2em;
+        }
+
+        label {
+            display: block;
+            margin: 10px 0 5px;
+        }
+
+        select, input {
+            width: 60%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #4CAF50;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Suculentas</h1>
+        <h2>Bris</h2>
+    </header>
+
+    <main>
+        <section class="plantas">
+            <div class="planta">
+                <img src="echeveria.jpg" alt="Echeveria" class="planta-img">
+                <p class="precio">$4500</p>
+                <h3>Echeveria</h3>
+                <p class="cuidados">Cuidados: Sol indirecto, riego moderado.</p>
+            </div>
+
+            <div class="planta">
+                <img src="aloe_vera.jpg" alt="Aloe Vera" class="planta-img">
+                <p class="precio">$4500</p>
+                <h3>Aloe Vera</h3>
+                <p class="cuidados">Cuidados: Sol directo, riego moderado.</p>
+            </div>
+
+            <div class="planta">
+                <img src="crassula_ovata.jpg" alt="Crassula Ovata" class="planta-img">
+                <p class="precio">$4500</p>
+                <h3>Crassula Ovata</h3>
+                <p class="cuidados">Cuidados: Sol indirecto, riego moderado.</p>
+            </div>
+
+            <div class="planta">
+                <img src="kalanchoe.jpg" alt="Kalanchoe" class="planta-img">
+                <p class="precio">$4500</p>
+                <h3>Kalanchoe</h3>
+                <p class="cuidados">Cuidados: Sol indirecto, riego moderado.</p>
+            </div>
+
+            <div class="planta">
+                <img src="haworthia.jpg" alt="Haworthia" class="planta-img">
+                <p class="precio">$4500</p>
+                <h3>Haworthia</h3>
+                <p class="cuidados">Cuidados: Sol indirecto, riego moderado.</p>
+            </div>
+
+            <div class="planta">
+                <img src="agave.jpg" alt="Agave" class="planta-img">
+                <p class="precio">$4500</p>
+                <h3>Agave</h3>
+                <p class="cuidados">Cuidados: Sol directo, riego moderado.</p>
+            </div>
+
+            <div class="planta">
+                <img src="graptopelatum.jpg" alt="Graptopelatum" class="planta-img">
+                <p class="precio">$4500</p>
+                <h3>Graptopelatum</h3>
+                <p class="cuidados">Cuidados: Sol indirecto, riego moderado.</p>
+            </div>
+
+            <div class="planta">
+                <img src="sempervivum.jpg" alt="Sempervivum" class="planta-img">
+                <p class="precio">$4500</p>
+                <h3>Sempervivum</h3>
+                <p class="cuidados">Cuidados: Sol directo, riego moderado.</p>
+            </div>
+        </section>
+
+        <section class="compra">
+            <h3>¿Qué planta deseas comprar?</h3>
+            <form action="procesar_compra.php" method="POST">
+                <label for="planta">Selecciona la planta:</label>
+                <select id="planta" name="planta">
+                    <option value="Echeveria">Echeveria</option>
+                    <option value="Aloe Vera">Aloe Vera</option>
+                    <option value="Crassula Ovata">Crassula Ovata</option>
+                    <option value="Kalanchoe">Kalanchoe</option>
+                    <option value="Haworthia">Haworthia</option>
+                    <option value="Agave">Agave</option>
+                    <option value="Graptopelatum">Graptopelatum</option>
+                    <option value="Sempervivum">Sempervivum</option>
+                </select>
+
+                <label for="pago">Tipo de pago:</label>
+                <select id="pago" name="pago">
+                    <option value="Tarjeta">Tarjeta</option>
+                    <option value="Efectivo">Efectivo</option>
+                    <option value="Mercado Pago">Mercado Pago</option>
+                </select>
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo" required>
+
+                <label for="telefono">Número de teléfono:</label>
+                <input type="text" id="telefono" name="telefono" value="2804262634" disabled>
+
+                <button type="submit">Realizar compra</button>
+            </form>
+            <p>Una vez realizada la compra, recibirás un correo con los detalles de tu compra.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Teléfono de contacto: 2804262634</p>
+    </footer>
+</body>
+</html>
